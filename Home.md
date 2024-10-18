@@ -7,7 +7,7 @@ Welcome to the **RozetkaPay Android SDK** documentation!
 
 <br/>
 
-# 📦 Installation & Configuration
+# Installation & Configuration
 
 [Installation](https://github.com/rozetkapay/android-sdk/wiki/Installation)
 
@@ -17,13 +17,13 @@ Welcome to the **RozetkaPay Android SDK** documentation!
 
 <br/>
 
-# 📚 Examples & Demos
+# Examples & Demos
 
 [Examples](https://www.notion.so/Examples-09894fe85d2e4bf38319f2adc0ddd272?pvs=21)
 
 <br/>
 
-# 🔄 Flows
+# Flows
 
 [Tokenization Flow](https://github.com/rozetkapay/android-sdk/wiki/Tokenization-Flow)
 
