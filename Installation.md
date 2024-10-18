@@ -1,5 +1,7 @@
 To integrate the RozetkaPay SDK into your Android app, follow the steps below. Ensure your project meets the minimum requirements and add the necessary dependencies to your project.
 
+# Installation
+
 ## Requirements
 
 Before integrating RozetkaPay, make sure your project meets the following requirements:
