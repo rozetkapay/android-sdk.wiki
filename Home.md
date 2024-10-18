@@ -9,9 +9,9 @@ Welcome to the **RozetkaPay Android SDK** documentation!
 
 # 📦 Installation & Configuration
 
-[Installation Guide](https://github.com/rozetkapay/android-sdk/wiki/Installation)
+[Installation](https://github.com/rozetkapay/android-sdk/wiki/Installation)
 
-[Configuration Guide](https://github.com/rozetkapay/android-sdk/wiki/Configuration)
+[Configuration](https://github.com/rozetkapay/android-sdk/wiki/Configuration)
 
 [UI Configuration](https://github.com/rozetkapay/android-sdk/wiki/UI-Configuration)
 
