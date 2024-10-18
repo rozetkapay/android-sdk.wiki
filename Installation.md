@@ -56,7 +56,7 @@ Add the following dependency to your application's `build.gradle` (or `build.gra
 implementation("com.rozetkapay:sdk:{version}")
 ```
 
-Number of the last version of the library you can find here  https://github.com/rozetkapay/android-sdk/releases
+Number of the last version of the library you can find here [Releases](https://github.com/rozetkapay/android-sdk/releases)
 
 ## **Jetpack Compose**
 
