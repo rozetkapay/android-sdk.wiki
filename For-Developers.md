@@ -2,7 +2,7 @@
 
 > This page describes the process of creating and publishing a new release to Maven. Please follow the instructions below to ensure everything is done correctly.
 
-### Technical details:
+### Technical details
 
 - We use GitHub Actions to implement the CI/CD process for the SDK for Android. You can find these actions at [Actions](https://github.com/rozetkapay/android-sdk/actions).
 - All releases are stored in GitHub at [Releases](https://github.com/rozetkapay/android-sdk/releases). Creating a release also includes building and publishing the Maven artifact.
@@ -10,7 +10,7 @@
 - Creating a release and publishing a Maven package is fully automated with GitHub Actions. You do not need to run and deploy them manually from your local machine.
 
 
-### Release workflow:
+### Release workflow
 
 1. Change the `versionName` variable of the SDK library. This parameter is located in the `build.gradle.kts` file in the root of the project. Commit these changes to the repository.
 
