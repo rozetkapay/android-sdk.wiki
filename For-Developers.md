@@ -30,4 +30,5 @@
     
     <img width="681" alt="Screenshot 2024-10-11 at 15 19 30" src="https://github.com/user-attachments/assets/7e924b8a-724e-444a-9c18-c7ca9f9d7c08">
     
-5. That's all 🎉! The new release has been created, and the new package has been published to Maven. You can check them on the appropriate pages of the GitHub repository.
+5. That's all 🎉!  
+    The new release has been created, and the new package has been published to Maven. You can check them on the appropriate pages of the GitHub repository.
