@@ -10,7 +10,7 @@ Welcome to the **RozetkaPay Android SDK** documentation!
 
 # 📦 Installation & Configuration
 
-[Installation Guide](https://www.notion.so/Installation-b42c0a1d76dc40ada857d990497f3d37?pvs=21)
+[Installation Guide](https://github.com/rozetkapay/android-sdk/wiki/Installation)
 
 [Configuration Guide](https://www.notion.so/Configuration-ce97617dd9ba4d65ba6093c99107b722?pvs=21)
 
