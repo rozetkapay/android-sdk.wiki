@@ -1,3 +1,6 @@
+<img src="https://github.com/user-attachments/assets/6319f2c7-bdc8-4381-b866-5609bacc6e6c" alt="drawing" width="400"/>  
+
+
 Welcome to the **RozetkaPay Android SDK** documentation!
 > The RozetkaPay SDK provides customizable UI components to securely collect card details and manage full payment flows, allowing you to create an efficient and secure payment experience.
 
@@ -15,13 +18,13 @@ Welcome to the **RozetkaPay Android SDK** documentation!
 
 [UI Configuration](https://github.com/rozetkapay/android-sdk/wiki/UI-Configuration)
 
-<br/>
+
 
 # Examples & Demos
 
 [Examples](https://github.com/rozetkapay/android-sdk/wiki/Examples)
 
-<br/>
+
 
 # Flows
 
