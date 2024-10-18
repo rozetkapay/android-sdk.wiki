@@ -19,7 +19,7 @@ Welcome to the **RozetkaPay Android SDK** documentation!
 
 # Examples & Demos
 
-[Examples](https://www.notion.so/Examples-09894fe85d2e4bf38319f2adc0ddd272?pvs=21)
+[Examples](https://github.com/rozetkapay/android-sdk/wiki/Examples)
 
 <br/>
 
