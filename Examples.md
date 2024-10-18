@@ -5,3 +5,19 @@ You can explore the demo application to understand how to implement various paym
 Check out the demo application on GitHub: [Demo App](https://github.com/rozetkapay/android-sdk/tree/dev/demo)
 
 > The repository contains example code for all supported RozetkaPay SDK features. This is an excellent resource for learning how to integrate the RozetkaPay SDK into your app and customize it to meet your needs.
+
+You can find basic instructions for the main SDK features below:
+
+# Tokenization
+
+[Card Tokenization Flow](https://github.com/rozetkapay/android-sdk/wiki/Examples:-Card-Tokenization-Flow)
+
+# Configuration
+
+[Custom expiration date validation rules](https://github.com/rozetkapay/android-sdk/wiki/Examples:-Custom-expiration-date-validation-rules)
+
+# Payments
+
+[Payment flow]()
+
+[GooglePay Integration](https://github.com/rozetkapay/android-sdk/wiki/Examples:-GooglePay-Integration)
