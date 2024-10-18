@@ -1,0 +1,1 @@
+To create custom card expiration date validation rules, you can set the cardExpirationDateValidationRule field inside the validationRules object during the SDK initialization. This allows you to define your own rules for validating card expiration dates, ensuring that they meet your specific requirements.
