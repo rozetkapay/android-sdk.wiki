@@ -26,6 +26,6 @@ Welcome to the **RozetkaPay Android SDK** documentation!
 
 # 🔄 Flows
 
-[Tokenization Flow](https://www.notion.so/Tokenization-flow-8aa2aef90a114663982148c4ecfba44b?pvs=21)
+[Tokenization Flow](https://github.com/rozetkapay/android-sdk/wiki/Tokenization-Flow)
 
-[Payment Flow](https://www.notion.so/Payment-flow-bf8ec0e11024484197a932b159c81541?pvs=21)
+[Payment Flow](https://github.com/rozetkapay/android-sdk/wiki/Payments-Flow)
