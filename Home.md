@@ -1,4 +1,3 @@
-
 Welcome to the **RozetkaPay Android SDK** documentation!
 > The RozetkaPay SDK provides customizable UI components to securely collect card details and manage full payment flows, allowing you to create an efficient and secure payment experience.
 
@@ -9,7 +8,7 @@ Welcome to the **RozetkaPay Android SDK** documentation!
 
 <br/>
 
-## 📦 Installation & Configuration
+# 📦 Installation & Configuration
 
 [Installation Guide](https://www.notion.so/Installation-b42c0a1d76dc40ada857d990497f3d37?pvs=21)
 
@@ -19,13 +18,13 @@ Welcome to the **RozetkaPay Android SDK** documentation!
 
 <br/>
 
-## 📚 Examples & Demos
+# 📚 Examples & Demos
 
 [Examples](https://www.notion.so/Examples-09894fe85d2e4bf38319f2adc0ddd272?pvs=21)
 
 <br/>
 
-## 🔄 Flows
+# 🔄 Flows
 
 [Tokenization Flow](https://www.notion.so/Tokenization-flow-8aa2aef90a114663982148c4ecfba44b?pvs=21)
 
