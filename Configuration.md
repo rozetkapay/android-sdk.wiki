@@ -1,0 +1,1 @@
+In the RozetkaPay SDK, all UI configuration parameters can be changed with each call of the SDK functions, allowing you to customize the user interface dynamically as needed. However, all business logic configurations, such as validation rules, are set during initialization and cannot be altered afterward
