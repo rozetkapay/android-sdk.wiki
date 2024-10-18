@@ -5,8 +5,9 @@ Welcome to the **RozetkaPay Android SDK** documentation!
 🔗 **Source Code**: [GitHub Repository](https://github.com/rozetkapay/android-sdk)
 
 
-### 📘 Need help? Visit our [GitHub Issues](https://github.com/rozetkapay/android-sdk/issues) for support.
+📘 **Need help?** Visit our [GitHub Issues](https://github.com/rozetkapay/android-sdk/issues) for support.
 
+<br/>
 
 ## 📦 Installation & Configuration
 
@@ -16,12 +17,13 @@ Welcome to the **RozetkaPay Android SDK** documentation!
 
 [UI Configuration](https://www.notion.so/UI-Configuration-18e7e1e388fe4a8fa600c70ce7ed314e?pvs=21)
 
-
+<br/>
 
 ## 📚 Examples & Demos
 
 [Examples](https://www.notion.so/Examples-09894fe85d2e4bf38319f2adc0ddd272?pvs=21)
 
+<br/>
 
 ## 🔄 Flows
 
