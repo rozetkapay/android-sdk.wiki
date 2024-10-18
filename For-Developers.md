@@ -10,7 +10,7 @@
 - Creating a release and publishing a Maven package is fully automated with GitHub Actions. You do not need to run and deploy them manually from your local machine.
 
 
-## Release workflow:
+### Release workflow:
 
 1. Change the `versionName` variable of the SDK library. This parameter is located in the `build.gradle.kts` file in the root of the project. Commit these changes to the repository.
 
