@@ -1,5 +1,3 @@
-# RozetkaPay SDK Documentation
-
 RozetkaPay SDK simplifies the process of integrating payment flows into your application. The primary class used to manage payments is `PaymentSheet`. To initiate a payment, you must provide authentication information and specific payment parameters.
 
 > UI representation of payment flow can be found here:  
