@@ -20,6 +20,8 @@ You can find basic instructions for the main SDK features below:
 
 [Payment Flow](https://github.com/rozetkapay/android-sdk/wiki/Examples:-Payments-Flow)
 
+[Batch Payment Flow](https://github.com/rozetkapay/android-sdk/wiki/Examples:-Batch-Payments-Flow)
+
 [Payment Types](https://github.com/rozetkapay/android-sdk/wiki/Examples:-Payment-Types)
 
 [GooglePay Integration](https://github.com/rozetkapay/android-sdk/wiki/Examples:-GooglePay-Integration)
