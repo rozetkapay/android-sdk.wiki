@@ -2,7 +2,7 @@ RozetkaPay SDK offers seamless integration with Google Pay, allowing users to co
 
 ## Enabling Google Pay in Payment Flow
 
-To enable Google Pay for a payment, you need to pass an instance of `GooglePayConfig` to the `PaymentParameters` object when initiating the payment flow. The `GooglePayConfig` allows you to configure the integration for both test and production environments.
+To enable Google Pay for a payment, you need to pass an instance of `GooglePayConfig` to the `RegularPayment` object when initiating the payment flow. The `GooglePayConfig` allows you to configure the integration for both test and production environments.
 
 ### Key Components:
 
@@ -28,18 +28,21 @@ Here’s an example of how to pass the `GooglePayConfig` when initiating a payme
 ```kotlin
 paymentSheet.show(
     clientAuthParameters = ClientAuthParameters(
-        token = "auth_token"
+        token = "auth_token", 
+        widgetKey = "widget_key" 
     ),
     parameters = PaymentParameters(
         amountParameters = PaymentParameters.AmountParameters(
-            amount = 10000,  // 100.00 UAH
+            amount = 10000, 
             currencyCode = "UAH"
         ),
-        orderId = "unique_order_id",
-        
-        googlePayConfig = GooglePayConfig.Production(
-            merchantId = "your_merchant_id",  // gateway_merchant_id
-            merchantName = "Your Merchant Name"
+        externalId = "unique_external_id",  
+        paymentType = RegularPayment(
+            allowTokenization = false,
+            googlePayConfig = GooglePayConfig.Production(
+                merchantName = "merchant_name", // replace with your actual merchant name
+                merchantId = "merchant_id", // replace with your actual merchant ID
+            )
         )
     )
 )
