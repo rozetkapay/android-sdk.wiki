@@ -32,29 +32,12 @@ Payment configuration is encapsulated in the `PaymentParameters` class.
 
 ---
 
-## Payment Types (`paymentType`)
+## Payment Types
 
-The `paymentType` field defines **how** the payment will be executed. It is a `sealed interface` designed for extensibility. Currently supported types:
+RozetkaPay SDK supports different types of payments depending on your use case – from standard card entry to tokenized cards. These are configured using the `paymentType` field inside `PaymentParameters`.
 
-### 1. `RegularPayment` (default)
-
-Used for traditional card entry and Google Pay-based flows.
-
-**Fields:**
-- `allowTokenization` – Whether to tokenize the card during payment (default: `true`).
-- `cardFieldsParameters` – Customize card fields (e.g., show/hide email or name fields).
-- `googlePayConfig` – Optional. If `null`, Google Pay will be disabled.
-
-    > More about GooglePay configuration and how to use it is available here [GooglePay Integration](https://github.com/rozetkapay/android-sdk/wiki/Examples:-GooglePay-Integration)
-
-### 2. `SingleTokenPayment`
-
-Used when paying with a saved card token. No card entry will be presented to the user.
-
-**Fields:**
-- `token` – Card token to use.
-
-> Note: This architecture is future-ready. Expect additional `PaymentTypeConfiguration` variants like Apple Pay, recurring billing, and others.
+We’ve moved detailed documentation for all supported payment types to a separate page.  
+👉 [See Supported Payment Types](https://github.com/rozetkapay/android-sdk/wiki/Examples:-Payment-Types)
 
 ---
 
