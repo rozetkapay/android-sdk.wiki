@@ -38,10 +38,12 @@ fun TokenizationScreen() {
             client = ClientWidgetParameters(
                 widgetKey = "rozetka_pay_widget_key",
             ),
-            parameters = TokenizationParameters( // optional
-                cardNameField = FieldRequirement.Optional, // optional card name field
-                cardholderNameField = FieldRequirement.Required, // required cardholder name field
-                emailField = FieldRequirement.None, // hide email field
+             parameters = TokenizationParameters(
+                cardFieldsParameters = CardFieldsParameters( // optional
+                    cardNameField = FieldRequirement.Optional,
+                    emailField = FieldRequirement.Optional,
+                    cardholderNameField = FieldRequirement.Optional,
+                ),
             ),
             themeConfigurator = myThemeConfigurator,  // optional
         )
@@ -78,9 +80,13 @@ class SampleTokenizationActivity :
                 client = ClientWidgetParameters(
                     widgetKey = "rozetka_pay_widget_key",
                 ),
-                parameters = TokenizationParameters( // optional
-                    cardNameField = FieldRequirement.Optional, // optional card name field
-               ),
+                parameters = TokenizationParameters(
+                    cardFieldsParameters = CardFieldsParameters( // optional
+                        cardNameField = FieldRequirement.Optional,
+                        emailField = FieldRequirement.Optional,
+                        cardholderNameField = FieldRequirement.Optional,
+                     ),
+                ),
                 themeConfigurator = myThemeConfigurator,  // optional
             )
         }
