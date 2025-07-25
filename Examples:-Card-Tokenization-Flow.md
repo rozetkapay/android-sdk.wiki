@@ -1,3 +1,5 @@
+## TokenizationSheet
+
 Class `TokenizationSheet` is used to manage all tokenization processes.
 
 Keys required to perform requests provided by RozetkaPay:
@@ -111,3 +113,61 @@ class SampleTokenizationActivity :
     }
 }
 ```
+
+---
+
+## TokenizationForm
+
+`TokenizationForm` is a composable UI component for built-in tokenization, allowing you to embed the tokenization flow directly into your existing Compose UI.
+
+### Parameters
+
+All configuration options available for `TokenizationSheet` are also supported in `TokenizationForm`. Additionally, you can add custom composable content below the button and control the visibility and text of certain elements. All these options are provided via `TokenizationFormParameters`.
+
+### Usage Example
+
+```kotlin
+
+@Composable
+fun MyScreen() {
+    TokenizationForm(
+        client = ClientWidgetParameters(
+            widgetKey = "rozetka_pay_widget_key",
+        ),
+        parameters = TokenizationFormParameters(
+            cardFieldsParameters = CardFieldsParameters(  // optional
+                cardNameField = FieldRequirement.Optional,
+                emailField = FieldRequirement.Optional,
+                cardholderNameField = FieldRequirement.Optional,
+            ),
+            stringResourcesProvider = object: TokenizationStringResourcesProvider{ // optional
+                override val saveButtonTitle: String
+                    get() = "Save Card"
+            },
+            showCardFormTitle = false, // optional
+            showLegalBlock = true // optional
+        ),
+        themeConfigurator = RozetkaPayThemeConfigurator(), // optional
+        onResult = { result ->
+            when (result) {
+                is TokenizationResult.Complete -> {
+                    val tokenizedCard = result.tokenizedCard
+                    // card successfully tokenized
+                }
+
+                is TokenizationResult.Failed -> {
+                    // tokenization failed
+                    val (message, error) = result
+                }
+
+                TokenizationResult.Cancelled -> {
+                    // tokenization was cancelled by user
+                }
+            }
+        }
+    )
+}
+```
+
+You can place `TokenizationForm` anywhere in your Compose UI tree where you want to provide card tokenization functionality inline, without showing a separate sheet or dialog.
+
