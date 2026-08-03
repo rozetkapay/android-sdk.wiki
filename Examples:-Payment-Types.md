@@ -47,3 +47,23 @@ This method allows users to pay using an existing card token. It’s a seamless,
   The card token generated from a previous successful payment or created using card tokenization flow
 
 ---
+## 3. `GooglePayPayment`                                                                                                                                                      
+                                                                                                                                                                                
+  This method launches the payment flow directly into Google Pay, skipping the card-form / payment-method-selection UI entirely. It's meant to be used together with a          
+  standalone, Google-branded Pay button placed directly in your own app's UI (e.g. on a product page or cart screen), so that tapping it goes straight to the Google Pay sheet  
+  instead of showing the full RozetkaPay payment sheet.                                                                                                                         
+                                                                                                                                                                                
+  Under the hood this reuses the exact same payment flow — including 3DS confirmation — as picking Google Pay from inside a `RegularPayment` sheet; it's simply started already 
+  in "Google Pay only" mode.                                                                                                                                                    
+                                                                                                                                                                                
+  ### Features                                                                                                                                                                  
+                                                                                                                                                                                
+  - **No Card-Form UI** – The sheet skips straight to Google Pay, with only a brief loading state shown while Google Pay and, if needed, 3DS confirmation resolve.              
+  - **Standalone Button** – Designed to be triggered from your own `GooglePayButton` composable rather than from inside the SDK's sheet.                                        
+                                                                                                                                                                                
+  ### Configuration Fields                                                                                                                                                      
+                                                                                                                                                                                
+  - `googlePayConfig`: `GooglePayConfig`                                                                                                                                        
+    Configuration required to complete the Google Pay flow. See [GooglePay Integration](https://github.com/rozetkapay/android-sdk/wiki/Examples:-GooglePay-Integration) for the 
+  available `Test`/`Production` configurations. 
+---
