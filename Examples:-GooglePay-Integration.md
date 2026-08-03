@@ -52,3 +52,58 @@ paymentSheet.show(
 
 - **Test vs Production**: Ensure that you use the test configuration only for testing purposes. It should not be included in production builds.
 - **Merchant ID**: The `merchantId` (gatewayMerchantId) is a critical part of the Google Pay integration. It must be a unique identifier, which you can obtain from RozetkaPay’s Support team. Using an incorrect or invalid `merchantId` could lead to payment failures.
+
+## Standalone Google Pay Button
+
+By default, Google Pay is offered as one of the options inside the SDK's own payment sheet (see above). If you'd rather place a real, Google-branded Pay button directly in your own app's UI — a product page, a cart screen, etc. — and have it pay immediately on tap, with no card form or method-selection sheet shown first, use the SDK's standalone `GooglePayButton` composable together with the [`GooglePayPayment`](https://github.com/rozetkapay/android-sdk/wiki/Examples:-Payment-Types) payment type.
+
+Tapping this button goes through the exact same flow — including 3DS confirmation — as picking Google Pay from inside a `RegularPayment` sheet; it's simply started already in "Google Pay only" mode.
+
+### `GooglePayButton`
+
+`GooglePayButton` is a pure UI component: it checks Google Pay availability and renders the native button (rendering nothing if Google Pay isn't available on the current device), but it does **not** launch a payment sheet itself. You wire its `onClick` to your own existing `PaymentSheet`/`BatchPaymentSheet`, passing `GooglePayPayment` as the `paymentType`:
+
+```kotlin
+val paymentSheet = rememberPaymentSheet(
+    onResultCallback = { result ->
+        // handle PaymentResult
+    }
+)
+
+GooglePayButton(
+    googlePayConfig = googlePayConfig,
+    onClick = {
+        paymentSheet.show(
+            clientAuthParameters = ClientAuthParameters(
+                token = "auth_token",
+                widgetKey = "widget_key"
+            ),
+            parameters = PaymentParameters(
+                amountParameters = PaymentParameters.AmountParameters(
+                    amount = 10000,
+                    currencyCode = "UAH"
+                ),
+                externalId = "unique_external_id",
+                paymentType = GooglePayPayment(
+                    googlePayConfig = googlePayConfig,
+                )
+            )
+        )
+    }
+)
+```
+
+The same pattern applies to batch payments — wire `onClick` to `batchPaymentSheet.show(...)` with a `BatchPaymentParameters` whose `paymentType` is `GooglePayPayment`, using `rememberBatchPaymentSheet` instead. See [Batch Payment Flow](https://github.com/rozetkapay/android-sdk/wiki/Examples:-Batch-Payments-Flow) for details on batch payments.
+
+### Parameters
+
+- `googlePayConfig`: `GooglePayConfig`  
+  Same `Test`/`Production` configuration described above — used both to check Google Pay availability and to render the button.
+
+- `themeConfigurator`: `RozetkaPayThemeConfigurator` (optional)  
+  Pass the same theme configurator you use for `.show(...)` so the button's rounded corners and sizing stay in sync with your sheet's theme.
+
+- `onClick`: `() -> Unit`  
+  Called when the user taps the button. This is where you launch your `PaymentSheet`/`BatchPaymentSheet` with `GooglePayPayment`, as shown above.
+
+> If Google Pay isn't available on the user's device, `GooglePayButton` renders nothing, so make sure your layout doesn't depend on the button always being present.
