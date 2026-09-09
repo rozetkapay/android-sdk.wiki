@@ -61,9 +61,7 @@ Rule to validate the card expiration date. You can find more examples here: [Exa
 
 ### apiLanguage
 
-> Available since version `0.3.14`.
-
-The `apiLanguage` parameter controls the language of the localized status descriptions returned by the payment APIs (the `statusDescription` field of `CreatePaymentData`, `CheckPaymentData`, and their batch equivalents). Like the other business logic settings, it is applied once during initialization and cannot be changed afterward. The default value is `RozetkaPayLanguage.System`.
+The `apiLanguage` parameter controls the language of the localized status descriptions returned by the payment APIs. Like the other business logic settings, it is applied once during initialization and cannot be changed afterward. The default value is `RozetkaPayLanguage.System`.
 
 It accepts one of the `RozetkaPayLanguage` values:
 
