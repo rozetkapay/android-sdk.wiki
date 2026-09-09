@@ -1,4 +1,4 @@
-In the RozetkaPay SDK, all UI configuration parameters can be changed with each call of the SDK functions, allowing you to customize the user interface dynamically as needed. However, all business logic configurations, such as validation rules, are set during initialization and cannot be altered afterward
+In the RozetkaPay SDK, all UI configuration parameters can be changed with each call of the SDK functions, allowing you to customize the user interface dynamically as needed. However, all business logic configurations, such as validation rules and the API language, are set during initialization and cannot be altered afterward
 
 > For detailed information on UI configuration, including customizing colors, sizes, shapes, texts, and icons, please refer to the UI Configuration page: [UI Configuration](https://github.com/rozetkapay/android-sdk/wiki/UI-Configuration)
 
@@ -15,7 +15,8 @@ class MyApp : Application() {
             appContext = this,
             mode = RozetkaPaySdkMode.Production,
             enableLogging = false,
-            validationRules = RozetkaPaySdkValidationRules()
+            validationRules = RozetkaPaySdkValidationRules(),
+            apiLanguage = RozetkaPayLanguage.System
         )
     }
 }
@@ -57,3 +58,17 @@ Rule to validate the card expiration date. You can find more examples here: [Exa
     
 - **Custom Validation Rules:**
     You can create your own validation rules by implementing the `CardExpirationDateValidationRule` interface to suit your specific requirements.
+
+### apiLanguage
+
+> Available since version `0.3.14`.
+
+The `apiLanguage` parameter controls the language of the localized status descriptions returned by the payment APIs (the `statusDescription` field of `CreatePaymentData`, `CheckPaymentData`, and their batch equivalents). Like the other business logic settings, it is applied once during initialization and cannot be changed afterward. The default value is `RozetkaPayLanguage.System`.
+
+It accepts one of the `RozetkaPayLanguage` values:
+
+- `RozetkaPayLanguage.System`: the default. The language is resolved automatically from the current application/device locale — `English` when the active locale language is `en`, otherwise `Ukrainian`.
+- `RozetkaPayLanguage.Ukrainian`: always request Ukrainian status descriptions.
+- `RozetkaPayLanguage.English`: always request English status descriptions.
+
+If the backend does not return a localized value for the selected language, the SDK falls back to the default (non-localized) status description. This parameter affects only the API status descriptions; UI texts are localized separately (see [UI Configuration](https://github.com/rozetkapay/android-sdk/wiki/UI-Configuration)).

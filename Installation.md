@@ -90,7 +90,8 @@ class MyApp : Application() {
             appContext = this,
             mode = RozetkaPaySdkMode.Production, 
             enableLogging = false,
-            validationRules = RozetkaPaySdkValidationRules()
+            validationRules = RozetkaPaySdkValidationRules(),
+            apiLanguage = RozetkaPayLanguage.System
         )
     }
 }
@@ -104,3 +105,9 @@ class MyApp : Application() {
     - `RozetkaPaySdkMode.Development`: Use this mode for development and testing only. This mode is not suitable for production apps and should not be included in any released application.
 - `enableLogging: Boolean`: Optional parameter, `false` by default, enable or disable logging. Logging can be helpful for debugging during development but should be disabled in production environments to ensure security and performance.
 - `validationRules`: Custom validation rules for card details. The default is `RozetkaPaySdkValidationRules()`.
+- `apiLanguage: RozetkaPayLanguage`: Optional parameter, `RozetkaPayLanguage.System` by default (available since `0.3.14`). Sets the language of the localized status descriptions returned by the payment APIs. Possible values are:
+    - `RozetkaPayLanguage.System`: resolves the language from the current app/device locale (`English` for `en`, otherwise `Ukrainian`).
+    - `RozetkaPayLanguage.Ukrainian`: always use Ukrainian.
+    - `RozetkaPayLanguage.English`: always use English.
+
+    See [Configuration](https://github.com/rozetkapay/android-sdk/wiki/Configuration#apilanguage) for details.
